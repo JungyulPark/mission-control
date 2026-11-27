@@ -8,6 +8,8 @@
 
 ## 출시 앱 저장소
 
+[Claude Code 프로젝트 연결표 열기 (접근 권한 필요)](https://github.com/JungyulPark/WinnerCopy/issues/3) · 세션별 작업 브랜치, 확인한 커밋과 PR.
+
 | 앱 | 소스 | 역할 |
 |---|---|---|
 | 닥터칼로리 | [WinnerCopy](../projects/WinnerCopy) | 음식 사진 분석과 칼로리 퀴즈 |
