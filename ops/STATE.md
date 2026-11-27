@@ -2,9 +2,23 @@
 
 > 이 파일은 관제탑의 "기억"이다. 작업할 때마다 갱신한다.
 > 상태 표기: 🟢완성근접 / 🟡진행중 / 🔵아이디어 / ⚪보류 / ❌접기후보
-> 마지막 갱신: 2026-06-06 (kfortunes AdSense 진단 완료 → 재신청 전략 확정)
+> 마지막 갱신: 2026-11-27 (출시 앱 3개 저장소 연결)
 
 ---
+
+## 출시 앱 저장소
+
+| 앱 | 소스 | 역할 |
+|---|---|---|
+| 닥터칼로리 | [WinnerCopy](../projects/WinnerCopy) | 음식 사진 분석과 칼로리 퀴즈 |
+| KFortunes | [kfortunes](../projects/kfortunes) | 사주 풀이 |
+| Stylist Studio | [stylist-studio](../projects/stylist-studio) | 사진 기반 헤어·패션 스타일링 |
+
+표의 링크는 확인한 소스 커밋을 가리킨다. 각 소스의 최신 작업은 해당 저장소의 브랜치와 PR에서 확인한다. 로컬에서 세 앱만 받으려면 저장소 루트에서 다음 명령을 실행한다.
+
+```bash
+git submodule update --init -- projects/WinnerCopy projects/kfortunes projects/stylist-studio
+```
 
 ## 트랙 1 — 수익화 (광고형 웹앱 후보) ★현금 엔진
 이 트랙이 회사의 핵심. "데일리 재방문 + 광고 슬롯 + 어필리에이트" 템플릿으로 통일.
@@ -23,16 +37,16 @@
 
 | repo | 상태 | 비고 / 다음 액션 |
 |---|---|---|
-| kfortunes | 🟡 | =**KStar Match**(영문, K-pop 매칭, kstarmatch.com·Cloudflare). 목표=AdSense 재신청. **진단완료 6/6** — 반려사유: ①thin content(색인 가능 페이지 3개뿐, 그중 2개가 의무 약관/개인정보 → 실질 독자콘텐츠는 홈 1p ~300단어) ②결과페이지가 크롤러엔 빈 페이지(JS전용+noindex+robots Disallow, 정적본문 ≈0) ③About/Contact 부재(E-E-A-T). 면책 있으나 '의학·법률·재정 조언 아님' 명시 없음. **다음=최소 승인 패키지 일괄**: 영문 정적 콘텐츠글 8+ · About · Contact · sitemap갱신 · 면책보강 (+결과페이지 정적본문). 쪼개 재신청 금지(심사 1~2주 소요 → 한 방에). |
+| kfortunes | 🟡 | 사주 앱. 웹 배포 원본은 호스팅 설정에서 별도 확인. |
 | ksajudaily | 🔵 | 사주 데일리. kfortunes 템플릿 검증 후 복제 후보. |
 | Kcolor | 🔵 | 퍼스널컬러. 복제 후보. |
 | Kname | 🔵 | 이름풀이. 복제 후보. |
 | kfacestyle | 🔵 | 얼굴형 스타일. 복제 후보. |
-| stylist-studio | 🔵 | (public) 스타일리스트. 상태 확인 필요. |
+| stylist-studio | 🟡 | 스타일리스트 앱. 위 출시 앱 저장소 참조. |
 | Glowdecode | 🔵 | 상태 확인 필요. |
 | dreamrender | 🔵 | 꿈해몽 추정. 복제 후보. |
 | Kphotostudio | 🔵 | 상태 확인 필요. |
-| Kcal | 🔵 | 칼로리. 복제 후보. |
+| Kcal | ⚪ | 닥터맵 저장소. 닥터칼로리 작업은 위 WinnerCopy에서 진행. |
 | facerank | ⚪ | 민감 소지(외모 평가). 보류 권장. |
 | nobelminds | 🔵 | 상태 확인 필요. |
 | bibleforeveryone | 🔵 | 성경. 본인 관심사와 연결. 복제 후보. |
@@ -41,7 +55,6 @@
 | repo | 상태 | 비고 / 다음 액션 |
 |---|---|---|
 | automarketer | 🟡 | 자동 마케팅. n8n 파이프라인과 관계 확인. |
-| WinnerCopy | 🟡 | 1등앱 카피 분석 추정. 상태 확인. |
 | headshotMaker | 🟡 | 증명사진. 최근 활동 있음(6/2). |
 | Headshot | 🟡 | (public) 위와 관계 확인 필요. |
 

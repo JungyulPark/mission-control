@@ -1,0 +1,9 @@
+[submodule "projects/WinnerCopy"]
+	path = projects/WinnerCopy
+	url = https://github.com/JungyulPark/WinnerCopy.git
+[submodule "projects/kfortunes"]
+	path = projects/kfortunes
+	url = https://github.com/JungyulPark/kfortunes.git
+[submodule "projects/stylist-studio"]
+	path = projects/stylist-studio
+	url = https://github.com/JungyulPark/stylist-studio.git
